@@ -6,9 +6,9 @@
 
 **How it works:** a few hours after each appointment, Avalia.AI sends a Google review request through the business's own WhatsApp. The owner follows a dashboard showing how many messages went out, how many clients clicked the link and how many new reviews appeared on Google. Plans and subscriptions are managed in the product, with billing through Asaas.
 
-**Current status:** live in production in a proof-of-concept phase. Payment homologation in the Asaas sandbox was approved, with the full subscription cycle — plan change, cancellation and expiration — validated by tests; production billing runs with an active webhook. Migration to Meta's official WhatsApp API is in progress, with opt-out by replying SAIR.
+**Current status:** live in production in a proof-of-concept phase. Asaas sandbox homologation was approved; production billing homologation is still pending. WhatsApp sending is being validated through Evolution API, and migration to Meta's official API depends on company verification, with opt-out by replying SAIR.
 
-**Stack:** Next.js 14, TypeScript, Tailwind, shadcn/ui, Supabase (Auth, Postgres with row-level security, Edge Functions, pg_cron), Meta WhatsApp API, Asaas billing, Google Places API, Vercel.
+**Stack:** Next.js 14, TypeScript, Tailwind, shadcn/ui, Supabase (Auth, Postgres with row-level security, Edge Functions, pg_cron), Evolution API (WhatsApp validation), Asaas billing, Google Places API, Vercel.
 
 The rest of this README is in Portuguese.
 
