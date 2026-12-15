@@ -1,5 +1,17 @@
 # Avalia.AI
 
+## English summary
+
+**Avalia.AI is reputation and review management for local businesses** — salons, barbershops, aesthetic clinics and dental offices. Local businesses depend on Google reviews to win new customers, but asking every client for one, at the right moment, rarely happens consistently.
+
+**How it works:** a few hours after each appointment, Avalia.AI sends a Google review request through the business's own WhatsApp. The owner follows a dashboard showing how many messages went out, how many clients clicked the link and how many new reviews appeared on Google. Plans and subscriptions are managed in the product, with billing through Asaas.
+
+**Current status:** live in production in a proof-of-concept phase. Asaas sandbox homologation was approved; production billing homologation is still pending. WhatsApp sending is being validated through Evolution API, and migration to Meta's official API depends on company verification, with opt-out by replying SAIR.
+
+**Stack:** Next.js 14, TypeScript, Tailwind, shadcn/ui, Supabase (Auth, Postgres with row-level security, Edge Functions, pg_cron), Evolution API (WhatsApp validation), Asaas billing, Google Places API, Vercel.
+
+The rest of this README is in Portuguese.
+
 Gestão de reputação e avaliações para negócios locais: salões, barbearias, clínicas de estética e consultórios odontológicos.
 
 O Avalia.AI envia, pelo WhatsApp do próprio estabelecimento, um pedido de avaliação no Google para cada cliente atendido, algumas horas depois do atendimento. O dono acompanha no painel quantas mensagens saíram, quantos clientes clicaram no link e quantas avaliações novas apareceram no Google.
